@@ -1,0 +1,292 @@
+# Research Index
+
+Et kort, genfindeligt indeks over ressourcer, der er blevet behandlet og har givet en konkret læring. Rå links hører først hjemme i Research Inbox-chatten.
+
+## Processed insights
+
+### Geoff Charles om Ramp: Find den næste flaskehals
+
+- **Kilder:** [Konferenceoplæg](https://www.youtube.com/watch?v=ZG8Mf3P9xzI) og [Ramps egen beskrivelse af Inspect](https://ramp.com/blog/introducing-inspect). Fuld transskription ikke hentet. Noten bygger på videobeskrivelsen, offentligt indekserede transskriptuddrag og Ramps produktbeskrivelse.
+- **Bidrag:** Ramp bruger AI på tværs af produktarbejdet, fra kundesignaler og krav til udvikling, review, test og lancering. Inspect giver kolleger mulighed for at tilføre kontekst og justere retningen i en delt session før review.
+- **Anvendelse:** Afprøv en delt AI-arbejdsgang for én sagstype. Følg tid fra kundesignal til verificeret leverance, og mål hvor ventetid, review og omarbejde flytter sig. Ramp beskriver egen praksis. Casen giver ikke en uafhængig effektmåling.
+
+### Produktteams efter at byggetiden falder
+
+- **Christian Spliid, slides.** Teknisk kontekst (kode, test, data og værktøjer) kan bygges om. Forretningskontekst (kunder, regulering, marked og organisation) ændrer sig også uafhængigt af teamet. Slidene skelner mellem design/build/test, review/godkendelse/release og drift/observation/læring. Gør beslutninger læsbare for agenter, og giv dem en retning, der kan styre valg på tværs af opgaver.
+- **Anders Toxboe, slides og Pocket-referat.** Produkttrioen sætter retning og ønsket effekt. Udviklerpar gengiver intentionen med egne ord og foreslår første test. Sammen validerer de kundeadfærd og følger leverancen gennem QA, compliance og ibrugtagning. Slides navngiver SimplerQMS, mens Pocket-referatet navngiver Cynta QMS. Virksomhedsnavnet og de mundtlige effekttal bruges derfor ikke til at underbygge casen.
+- **Destination:** Team- og produktudviklings-POV’et. Brug i forsøg til at måle, hvor arbejdet venter, og om kunden tager ændringen i brug.
+
+### Olivia og Justine Moore om agenter som distributionskanal
+
+- **Kilde:** [a16z og The Prompting Company](https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/)
+- **Destination:** Enterprise SaaS.
+- **Bidrag:** I 11.307 gennemførte kørsler på fire forbrugeragenter undersøgte forfatterne, hvordan agenter finder og vælger produkter. For software giver det en hypotese om at måle, om en agent kan finde, sammenligne og anvende produktet for en konkret opgave. Forbrugertestene kan ikke fastslå betydningen for enterprise-indkøb.
+
+### Fra individuel AI-brug til fælles teamarbejdsgange
+
+- **Teamudvikling.** Skeln mellem individuel AI-brug, ændrede teamarbejdsgange og hændelsesudløst automation fra ticket til PR. Det sidste er Jones’ definition af en softwarefabrik. Vurdér leverancen videre gennem review og accept. [Daniel Jones](https://www.linkedin.com/posts/danieljoneseb_ive-been-using-this-model-to-help-categorise-share-7532015868910829569-XAjs/)
+- **Effektmåling.** Arkivér som sekundær reference til verifikation i feedbacksløjfer. Påstandene om 99 % af ingeniørerne og 300+ agenter er ikke verificeret. [Linas Beliūnas](https://www.linkedin.com/posts/linasbeliunas_nailed-it-anthropic-ai-research-lead-ugcPost-7531811965682405376-KHMw/)
+- **Platform og styring.** Brug som arkitekturhypotese: del komplekse forløb i trin med tydelige overleveringer, og placér godkendelse, hvor ansvaret skifter. Kundecasen er selvrapporteret. [Renchu (Richard) Song](https://www.linkedin.com/posts/renchu-richard-song-a4099247_every-x-engineering-was-a-bottleneck-heres-ugcPost-7531506347033493504-qu5e/)
+- **Platform og styring.** Yan gengiver kundeerfaringer med medarbejderbyggede agenter i tekniske og ikke-tekniske teams. Afprøv en grænseflade tæt på arbejdet. Ved genbrug på tværs af teamet skal ejerskab, adgang og omkostninger være synlige. Leverandørberetningen giver ingen sammenlignelige effektmål. [Jessica Yan](https://www.linkedin.com/posts/yan-jessica_after-we-launched-claude-managed-agents-share-7531040919224057857-82RI/)
+
+### Richard Bovey om Working with AI
+
+**Kildenote.** Bovey fremhæver sammenhængen mellem ændrede roller og fælles datafundament. Kommentarsporet omsætter det til en test: Kan fagpersonen se kilden og den regelversion, der gjaldt, og rette en afvigelse? Mål tid til afklaring og accepterede leverancer. Opslaget fortolker Anthropics eksisterende interviewmateriale. Fordelingen mellem hurtigere udførelse og bedre eller nye leverancer vedrører anvendelser med øget output. [Opslaget](https://www.linkedin.com/posts/richardbovey_agenticai-datastrategy-futureofwork-share-7531028687060738048-9jC5/) · [Læsbar primærkilde](https://www.anthropic.com/research/working-with-ai#reorganizing-around-ai)
+
+### Albert Sikkema og kommentarsporet om Elfsquads pods
+
+**Kildenote.** Elfsquads engineering lead Albert Sikkema beskriver makkerpar med én produktorienteret person og én udvikler, der ejer en epic fra idé til produktion. De afstemmer retning før udvikling og checker før go-live. Han præciserer, at nogle par vælger mini-Scrum. Kommentarerne peger på fortsat behov for inspektion og feedback, teknisk sparring og koordinering på tværs af systemejere. Det er en tidlig selvrapporteret case uden sammenlignelige effektmål. [Opslag og kommentarer](https://www.linkedin.com/posts/asikkema_we-dropped-scrum-in-our-engineering-team-share-7531347880222154752-f-CD/)
+
+### Organizing Intelligence og tre praktikerperspektiver
+
+- [Femke Plantinga](https://www.linkedin.com/posts/femke-plantinga_gbrain-is-built-for-one-person-what-do-share-7531329621636653057-ecKe/) konkretiserer fælles kontekst under **Hvad skal organisationen bygge?** Brug ejerskab, adgang, gyldighed og tid fra en rettelse i kilden til den slår igennem som vurderingskriterier. Opslagets produktoversigt er et udgangspunkt for undersøgelse.
+- [Adam Hede](https://www.linkedin.com/posts/adamhede_anthropic-is-out-with-another-piece-of-research-share-7530933101678493697-6Oim/) fremhæver bredere builder-roller under **Hvordan ændrer AI teams og produktudvikling?** Det er en fortolkning af det allerede registrerede Anthropic-studie. Afprøv bredere udførelse med selvstændigt fagligt review, hvor det er vigtigt.
+- [Ryan Schmaltz](https://www.linkedin.com/posts/ryanschmaltz_readinessdebt-ai-futureofwork-share-7530986138061217792-yfwR/) konkretiserer **Hvordan ved vi, om AI virker?** Mål reviewkø, beslutningsventetid og omarbejde, når AI øger produktionstempoet. Opslaget bygger delvist på samme Anthropic-studie som Hede.
+- [Imas, Koh og Legg](https://storage.googleapis.com/deepmind-media/papers/organizing-intelligence.pdf) skelner mellem opgavekompetence og evnen til at koordinere i større skala. Det supplerer team-POV’et med en teoretisk model, hvor komplementære kompetencer kan slå stærke enkeltpræstationer.
+
+### Ben Karl Moore — Pascal
+
+- **Kilde:** https://www.linkedin.com/posts/benkarlmoore_we-decided-to-cancel-our-claude-code-subscription-share-7531347318336327681-ERiT/
+- **Destination:** Hvad skal organisationen bygge?
+- **Bidrag:** Discovered Labs samlede workflows, adgangsstyring, sporbarhed og faglige evalueringer i en fælles agentopsætning. De tidlige resultater er selvrapporterede, og førmålingen var et skøn. Afprøv fælles faglige acceptkriterier og sporbarhed på tværs af teamets workflow.
+
+### Henrik Stenmann — start med arbejdet
+
+- **Kilde:** https://www.linkedin.com/posts/henrikstenmann_d%C3%A9t-jeg-h%C3%B8rer-allermest-fra-ledere-der-share-7531629898440810496-UrqM/
+- **Destination:** Hvor skal virksomheden begynde?
+- **Bidrag:** Spørg medarbejderne, hvilke opgaver de helst vil slippe for. Vælg få pålidelige startpunkter, og afsæt tid til læring. Praktikerens forslag kan bruges til at finde indgange til et større workflow.
+
+### Esben Friis-Jensen — idéfilter for AI-software
+
+- **Kilde:** https://www.linkedin.com/posts/esbenfriisjensen_ai-founderstories-software-share-7531671415645872130-_3HK/
+- **Destination:** Hvad sker der med enterprise SaaS?
+- **Bidrag:** Test om kunden kan løse samme problem med en generel model eller egen software. Kombinationen af abonnementsdata og AI-omkostninger giver et konkret forslag til at følge bruttomargin pr. kunde og funktion. Opslagets bredere margintal er ikke verificeret.
+
+### Werner Vogels: Tech predictions for 2027 and beyond
+
+- **Kilde:** [Werner Vogels](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
+- **Bidrag:** Konkretiserer POV’et om, hvad organisationen skal bygge. Gør datasuverænitet til et krav for hver arbejdsbelastning, og verificér ved deployment, hvor data behandles, hvem der kontrollerer nøglerne, og hvilke modeller der må bruges.
+- **Anvendelse:** Brug som designhypotese ved platformvalg. Vogels skriver fra et AWS-perspektiv.
+
+### Ray Rike: Bessemer AI 100
+
+- **Kilder:** [Ray Rikes opslag](https://www.linkedin.com/posts/rayrike_our-friends-at-bessemer-venture-partners-share-7530975922351525888-XS1B/) og [Bessemer AI 100](https://www.bvp.com/atlas/the-ai-100-benchmarks-for-the-third-supercycle)
+- **Bidrag:** Markedskontekst til enterprise SaaS. Bessemer opgør listens private værdiansættelser til 3.600 mia. USD. Frontier-labs og udviklere af fundamentmodeller står for 55 %, og de ti højest placerede selskaber står for 70 %.
+- **Anvendelse:** Brug koncentrationen som et øjebliksbillede af en udvalgt topgruppe. Følg omsætning, retention og marginer særskilt for at vurdere, om applikationslaget får en større del af værdien.
+
+### Working with AI
+
+- **Link:** https://www.anthropic.com/research/working-with-ai
+- **Tags:** Jobs, hiring, workflow redesign, learning, bottlenecks
+- **Core idea:** I interviews med Anthropic-kunder viste jobeffekten sig oftere i lavere ansættelser end i direkte jobtab. Højere oplevet værdi hang ofte sammen med ændrede jobroller og arbejdsgange. Undersøgelsen er kvalitativ og bygger på en ikke-repræsentativ kundestikprøve.
+- **Relevant destination:** `research/ai-pov-register.md` under job og teams.
+- **Next possible use:** Følg ansættelser, genbesættelser og eksternt arbejde. Kortlæg næste flaskehals og den faglige læring, som den gamle arbejdsgang gav.
+
+### Opportunity Solution Trees Built by AI: Inside Vistaly's Rebuild
+
+- **Link:** https://www.youtube.com/watch?v=zverZHvdpPo
+- **Tags:** Product; AI-native software; Human-AI interaction; Evals
+- **Core idea:** Et AI-native produkt kræver ofte redesign af hele arbejdsflowet, ikke blot en assistent oven på den gamle brugerflade. Pålidelighed afhænger af datakvalitet, flere analyselag, evals, deterministiske garantier og mulighed for at forstå eller rulle ændringer tilbage.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som produktcase, når et team overvejer AI-feature versus workflow-redesign, eller når “human in the loop” skal omsættes til konkret UX.
+
+### The Hard Part of AI Starts After the Pilot
+
+- **Link:** https://www.linkedin.com/pulse/hard-part-ai-starts-after-pilot-patrick-brown-hf6vc/
+- **Tags:** AI in organisations; Operating model; Leadership; Measurement
+- **Core idea:** Skalering handler om at kortlægge arbejdet, placere teknisk ekspertise tæt på fagfolkene, overføre ejerskab og gøre læring genbrugelig. Et stærkt modenhedssignal er, om den 50. løsning er lettere at bygge, styre og skalere end de første.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som case i diskussioner om vejen fra lokale AI-hacks til fælles organisatorisk kapabilitet.
+
+### AI is turning enterprise SaaS into a Sweetgreen
+
+- **Link:** https://www.linkedin.com/posts/mollydmorse_my-hot-take-ai-is-turning-enterprise-saas-activity-7513242666860482562-JmvB/
+- **Tags:** Enterprise SaaS; Product strategy; AI market
+- **Core idea:** En mulig SaaS-vinderformel er et gennemtænkt standardprodukt med et enkelt AI-baseret tilpasningslag — ikke enten ren standardsoftware eller fuld egenudvikling.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Test hypotesen mod markedsdata og konkrete cases om opgraderinger, forks, support og build-versus-buy.
+
+### Services: The New Software
+
+- **Links:** https://sequoiacap.com/article/services-the-new-software og https://www.linkedin.com/posts/dilinigalanga_vcs-are-putting-serious-money-behind-a-model-share-7513661488562245632-7wXk/
+- **Tags:** AI market; Business model; Services as software; Income opportunity
+- **Core idea:** AI-native virksomheder kan sælge arbejdet eller resultatet frem for softwareadgang. De letteste indgange er afgrænsede, intelligens-tunge opgaver, der allerede outsources; den reelle margin skal medregne inference, menneskelig supervision og afviste leverancer.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som mulighedsfilter for produkt- og indkomstidéer: eksisterende budget, klart resultat, verificerbar kvalitet og realistisk cost of goods sold.
+
+### Atonom canceled Claude
+
+- **Links:** https://atonom.ai/autonomous/we-canceled-claude-deel-added-140m-without-hiring-and-meta-added-158b-sep-2026 og https://www.linkedin.com/posts/jain-arvind_ai-company-atonom-recently-canceled-all-its-share-7514021072019562497-wxmd/
+- **Tags:** AI in organisations; Workflow; Measurement; Leadership
+- **Core idea:** Generelle AI-licenser kan flytte prompt-, bygge- og kontrolarbejde ud til hver medarbejder uden at skabe nettoværdi. Mål hele workflowet, inklusive modtagerens review og rettelser, og giv nogen ansvar for de automations, der faktisk skal drive arbejdet.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug “botsitting” som diagnose, når lokal tidsbesparelse ser ud til at skabe downstream-arbejde.
+
+### The AI metrics tree: an attempt to measure the effect
+
+- **Links:** https://stop-token.com/blog/ai-metrics-tree/ og https://www.linkedin.com/posts/alexanderbarakov_ai-ai-share-7518467642672791552-0eAp/
+- **Tags:** AI measurement; Analytics; Skills; Data governance
+- **Core idea:** Et brugbart måletræ forbinder adoption med succesfulde opgaver, tidsgevinst inklusive review, token- og fejlomkostninger, certificerede skills, AI-klare data, realiseret kapacitet og vækst i faktisk anvendte leverancer.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som udgangspunkt for en pragmatisk målemodel; marker manuelle baselines, opgaveklassifikation og succesvurdering som uløste områder.
+
+### Domain expertise plus a center-and-spokes AI model
+
+- **Links:** https://www.linkedin.com/posts/camhouser_twice-a-month-i-facilitate-hampton-groups-share-7518726515354791936-3PsM/ og https://ramp.com/data/ai-index-june-2026
+- **Tags:** AI adoption; Domain expertise; Operating model; Leadership
+- **Core idea:** Lokal domæneviden og eksperimentering skaber mulighederne; et lille centralt team leverer platform, enablement og fælles rammer. Høj usage er et adoptionssignal, ikke dokumentation for effekt.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug til at forklare balancen mellem central kapabilitet og distribueret opdagelse — og hvorfor AI-specialister alene sjældent kan redesigne arbejdet.
+
+### 50 MCPs and no ROI number
+
+- **Link:** https://www.linkedin.com/posts/laurens-nys_spoke-to-a-company-last-week-with-50-mcps-share-7520394792372080640-Ay0-/
+- **Tags:** AI infrastructure; MCP; Workflow redesign; Measurement
+- **Core idea:** Flere forbindelser er ikke det samme som AI-deployment. Baseline arbejdet, redesign workflowet, test på reelle cases og mål omkostning pr. kørsel mod faktisk tid, kvalitet og resultat.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som diagnose på infrastrukturdrevet adoption uden dokumenteret organisatorisk værdi.
+
+### Risk-tiered software factories
+
+- **Link:** https://www.linkedin.com/posts/moefayed_ai-softwarefactory-share-7518940080523235328-4V6X/
+- **Tags:** Software engineering; AI autonomy; Risk; Governance
+- **Core idea:** Autonomi i AI-softwareudvikling bør gradueres efter konsekvens, reversibilitet og blast radius. Et internt værktøj, der flytter penge eller ændrer adgang, kan kræve mere kontrol end en ufarlig kundevendt ændring.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug ved design af gates, review, telemetry og rollback for AI-genereret software.
+
+### Trainable agents and value-based unit economics
+
+- **Links:** https://www.linkedin.com/posts/yuechenzhao_for-the-past-year-we-built-and-sold-ai-agents-ugcPost-7518468081799688192-pYqT/ og https://www.linkedin.com/posts/avitchenko_ai-saas-pricing-share-7521289963070607361-qQfk/
+- **Tags:** Enterprise SaaS; Agents; Pricing; Unit economics
+- **Core idea:** Et agentprodukt kan vokse ved at overtage mere arbejde over tid, men skal prissættes og måles efter leveret værdienhed, faktisk inference og supervision — ikke automatisk efter seats. Organisationsviden og auditspor må ikke blive fanget i en uigennemsigtig agent.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug til produktstrategi, prisdesign og vurdering af agenters reelle moat og margin.
+
+### Why AI Makes You 100x Faster but Not Your Company
+
+- **Link:** https://www.youtube.com/watch?v=JGtkTjn4120
+- **Tags:** Production agents; Behavior specs; Evals; Human oversight
+- **Core idea:** Outcome-evals kan ikke alene forklare eller styre lange agentforløb. Definér få, vigtige forventninger til agentens adfærd, kontrollér om de efterleves i reelle trajectories, og brug forking eller simulering til at diagnosticere afvigelser. Graden af review bør følge både blast radius og dokumenteret kompetence.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug ved design af produktionsagenter, især hvor der findes faglig intention og acceptable arbejdsformer, men ikke ét entydigt korrekt facit.
+
+### Own the context — and the meaning
+
+- **Links:** https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-AI-operating-system-a-new-way-for-CEOs-to-run-the-enterprise og https://www.linkedin.com/posts/michaelmargolis_in-october-mckinsey-told-ceos-to-build-an-share-7523913274912985088-ji_h/
+- **Tags:** AI operating system; Semantic layer; Governance; Institutional knowledge
+- **Core idea:** Virksomhedens varige aktiv er ikke modellen, men en portabel, styret kontekst af begreber, relationer, regler og institutionel viden. Det kræver mennesker med mandat til at afgøre betydning og uenighed; en søgbar dokumentmasse er ikke nok.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug ved design af fælles AI-infrastruktur, ontologi, knowledge layer og beslutningsrettigheder omkring centrale forretningsdefinitioner.
+
+### The atomic unit is the workflow
+
+- **Links:** https://stockanalysis.com/stocks/pltr/transcripts/722806-q3-2026/ og https://www.linkedin.com/posts/mannionkevin_the-atomic-unit-is-the-workflow-thats-share-7523698661718069248-Bdx7/
+- **Tags:** Workflow; AI transformation; Measurement; Enterprise adoption
+- **Core idea:** Individuel produktivitet og logins kan stige uden virksomhedsværdi. Brug det samlede workflow — inklusive mennesker, AI, software, overleveringer og downstream-review — som analyseenhed, og mål det resultat flowet leverer.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug til valg af første AI-indsats, effektmåling og en kort betalt land-and-expand-afprøvning af ét workflow.
+
+### Volume is not value: stopping rules for AI
+
+- **Link:** https://www.gartner.com/en/newsroom/press-releases/2026-10-19-gartner-survey-finds-only-13-percent-of-cios-say-their-enterprise-has-realized-significant-or-transformational-value-from-ai
+- **Tags:** AI value; CIO; Stopping rules; Economics; Workforce redesign
+- **Core idea:** Definér værdien og stopkriterierne før start. Brug dem både ved pilotens overgang til produktion og løbende i drift; styr samtidig AI's runtime-omkostninger over hele livscyklussen.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug til portfolio-governance, pilot-gates og beslutninger om at fortsætte, ændre eller stoppe AI-initiativer.
+
+### Model companies move into deployment services
+
+- **Links:** https://openai.com/index/openai-launches-the-deployment-company/ og https://www.anthropic.com/news/enterprise-ai-services-company og https://www.ode.com/press/anthropic-blackstone-and-hellman-friedman-introduce-ode-with-anthropic-an-enterprise-ai-services-firm
+- **Tags:** AI deployment; Forward-deployed engineers; Services; Business model; Enterprise AI
+- **Core idea:** Modeladgang er ikke længere den eneste strategiske flaskehals. OpenAI og Anthropic har etableret særskilt kapacitet til workflowvalg, integration, governance, adoption og drift, hvilket gør deployment til et selvstændigt konkurrence- og værdilag.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug til vurdering af enterprise-AI-værdikæden, konsulentmuligheder, leverandørvalg, lock-in og pris-/marginmodeller.
+
+### Agent architecture is organization design
+
+- **Link:** https://www.linkedin.com/posts/delachica_agenticai-teamtopologies-conwayslaw-share-7525492455933239297-sIwW/
+- **Tags:** Agentic AI; Team Topologies; Product management; Organization design
+- **Core idea:** Agentgrænser, kontekst, tilladelser og overleveringer arver let organisationens siloer. Design team- og agentarkitektur sammen; jobtitler kan flyde, men nogen skal fortsat eje intention, kundebehov og verificerbare kvalitetskriterier.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug ved design af AI-native produktteams og til at udfordre “one-person team”-påstande, som overser koncentreret koordinering og risiko.
+
+### Technology transformation is system reconstruction
+
+- **Link:** https://www.linkedin.com/posts/s%C3%B8ren-christian-s%C3%B8ndergaard-poulsen_jeg-har-lavet-virkelig-mange-data-ai-strategier-share-7527821296534061056-j9pn/
+- **Tags:** AI strategy; Operating model; Decision architecture; Leadership; Culture
+- **Core idea:** Ny teknologi ændrer mulighedsrummet, men værdien kræver sammenhængende ændringer i strategi, værdikæder, arbejde, roller, organisation, beslutningsrettigheder, incitamenter og kultur. Det svageste lag kan begrænse hele transformationen.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som systemtjek af AI-strategier, så investering i værktøjer ikke forveksles med organisatorisk transformation.
+
+### From Hierarchy to Intelligence
+
+- **Link:** https://block.xyz/inside/from-hierarchy-to-intelligence
+- **Tags:** Organization design; World model; Product development; Leadership; AI-native company
+- **Core idea:** Block foreslår at erstatte dele af hierarkiets informationsrouting med en fælles virksomheds- og kundemodel, genbrugelige kapabiliteter og et intelligenslag. Mennesker organiseres som specialister, midlertidige outcome-ejere og player-coaches tættere på kunden og arbejdet.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som en konkret, radikal designhypotese om fremtidens organisation — med tydelig mærkning af, at Block selv beskriver overgangen som tidlig og risikofyldt, ikke som dokumenteret effekt.
+
+### SaaS as context system and agent control plane
+
+- **Link:** https://www.linkedin.com/posts/remeniuk_i-keep-coming-back-to-the-same-question-in-share-7527681803625590784-tIna/
+- **Tags:** Enterprise SaaS; MCP; Agents; Product strategy; Permissions; Audit
+- **Core idea:** SaaS-produktet behøver ikke eje den generelle AI-assistent. Det kan forblive centralt som struktureret system of record og control plane, hvor agenter får kontekst og afgrænsede rettigheder, mens mennesker deler tilstand, reviewer, godkender, fortryder og kan se, hvem eller hvad der handlede.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug ved produktstrategiske valg mellem MCP, ekstern agent, in-app copilot og proaktive produktagenter — og ved design af read/suggest/execute-rettigheder, versionsbundne godkendelser og reversible handlinger.
+
+### AI diligence beyond the roadmap slide
+
+- **Link:** https://www.linkedin.com/posts/jbijlani_every-software-cim-seems-to-come-with-an-share-7520698505561079808-Il33/
+- **Tags:** Enterprise SaaS; Pricing power; AI economics; Due diligence; System of record
+- **Core idea:** Et produkt kan bevare kunder, transaktioner og system-of-record-status, mens agenter omgår UI'et og presser seats og renewal-prismagt. Reel AI-økonomi kræver kohortedata, inkrementel omsætning og cost per task inklusive retries, review og support.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug ved SaaS-diligence og produktstrategi til at skelne teknisk relevans fra økonomisk forsvarbarhed.
+
+### No AI Slop: attention is the scarce resource
+
+- **Link:** https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948
+- **Tags:** AI quality; Human judgment; Review; Product development; Outcomes
+- **Core idea:** AI-output bliver slop, når afsenderen bruger mindre energi på kvalitet, end modtageren skal bruge på at forstå det. Billig produktion gør menneskelig opmærksomhed, ansvar og systemforbedring vigtigere end outputvolumen.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som kvalitetsprincip for AI-assisteret produktarbejde, dokumenter og kode — med risikobaseret review frem for enten total kontrol eller blind accept.
+
+### The emerging agentic stack needs promotion gates
+
+- **Link:** https://www.linkedin.com/posts/taavitammiste_for-a-while-its-felt-like-the-new-agentic-share-7529094001128402944-qz2L/
+- **Tags:** Agentic stack; Knowledge retrieval; Memory; Governance; Platform
+- **Core idea:** Intelligence, knowledge, memory og orchestration kræver evals og governance. Agentobservationer bør først blive fælles hukommelse efter accept, og midlertidige artefakter bør først blive fælles værktøjer, når nogen overtager ejerskab og vedligeholdelse.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug til arkitektur og operating model for retrieval, memory, lokale apps og promotion fra eksperiment til fælles kapabilitet.
+
+### Outcome ownership predicts AI initiative quality
+
+- **Link:** https://www.linkedin.com/posts/jaytsung_i-can-usually-tell-an-ai-initiative-is-going-share-7529574528868552704-70xG/
+- **Tags:** AI initiatives; Sponsorship; Measurement; Accountability; Baseline
+- **Core idea:** Tre faresignaler er en IT-/innovationssponsor uden outcome-ansvar, go-live som succeskriterium og et ikke-kvantificeret problem. En navngiven forretningsejer, baseline og tidsfast review gør initiativet beslutningsbart.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som preflight-check før kickoff; påstanden om sponsorstruktur er praktikererfaring, ikke kausal dokumentation.
+
+### The company as executable governance
+
+- **Link:** https://www.linkedin.com/posts/s%C3%B8ren-christian-s%C3%B8ndergaard-poulsen_kan-man-kravs-specificere-en-organisation-ugcPost-7527266635678744576-UVWY/
+- **Tags:** Executable governance; Strategy; Decision rights; Organizational memory; Agent autonomy
+- **Core idea:** Mere autonome agenter kræver maskinlæsbar strategisk intention, adfærd, mandat, governance og hukommelse. Men en organisation kan ikke antages fuldt kravspecificerbar, fordi kultur, målkonflikter og situationsbestemt skøn ikke altid kan modelleres.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som designhypotese for agentmandater og policy-as-code, altid med synlige modelgrænser og menneskelig konfliktløsning.
+
+### Outcome teams should own their agent factory
+
+- **Link:** https://www.linkedin.com/posts/alexeykrivitsky_i-see-the-product-engineering-organizations-share-7529108494273191936-lG4Y/
+- **Tags:** Product engineering; Outcome teams; Platform teams; Agent infrastructure; Organization design
+- **Core idea:** En centralt bygget AI-fabrik kan genskabe platformssiloer og fjerne læring fra dem, der ejer resultatet. Outcome-teams bør tune agentopsætningen mod virkeligt arbejde; fælles værktøjer bør høstes fra dokumenteret brug.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug ved design af grænsen mellem fælles AI-platform og lokale produktteams — med fragmentering som eksplicit modrisiko.
+
+### Commands are not data: a tactical agent boundary
+
+- **Link:** https://www.linkedin.com/feed/update/urn:li:activity:7524077602731405312/
+- **Tags:** Agent security; Prompt injection; Authorization; Risk tiers; Human approval
+- **Core idea:** Lad agenter læse fra mange systemer, men accepter kun kommandoer fra verificerede identiteter i eksplicit godkendte kanaler. Behandl alt andet indhold som ubetroet data, og graduer handlinger efter reversibilitet, blast radius og behov for eskalation.
+- **Relevant destination:** `research/ai-pov-register.md`
+- **Next possible use:** Brug som taktisk designregel for agenters instruktionskanaler, værktøjsrettigheder og human-in-the-loop. En allow-list er ikke tilstrækkelig uden mindst mulige rettigheder, handlingsvalidering og beskyttelse mod kompromitterede godkendte konti.
+
