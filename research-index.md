@@ -4,6 +4,13 @@ Et kort, genfindeligt indeks over ressourcer, der er blevet behandlet og har giv
 
 ## Processed insights
 
+### Afgrænset autonomi og ledelse tæt på arbejdet
+
+- **Sam Mindlin.** Giv agenten et afgrænset job, og lad arbejdsgangen eje tilstand, adgang, validering, eskalering og revisionsspor. Designhypotese til POV’et om arbejdsdeling mellem AI og mennesker. [Opslag](https://www.linkedin.com/posts/sammindlin_controlledautonomy-aiagents-enterpriseai-share-7533609912925564929-x-xa/)
+- **Marc Lerner.** En anonym case beskriver én PM for 60 udviklere med kundekendskab, tydelig retning og efterfølgende produktreview. Forholdstallet er anekdotisk. Under team-POV’et er det en hypotese om at flytte, hvornår produktekspertise bruges. [Opslag](https://www.linkedin.com/posts/mrlerner_one-of-my-former-coaching-clients-is-now-share-7534683572146905088-aMDP/)
+- **Stephan Schmidt.** Artiklen uddyber hypotesen om én ansvarlig pr. outcome, skriftlige statusopdateringer og AI-støttet opsamling af beslutningsbehov. Produktretning, arkitektur, faglig udvikling og dækning ved fravær kræver stadig et design. Kommentarsporet foreslår små grupper som alternativ, når dømmekraft og viden skal deles. [Opslag](https://www.linkedin.com/posts/stephanjschmidt_cto-engineeringleadership-productengineering-share-7534554948525809664-36ds/) · [Artikel](https://www.amazingcto.com/musings-on-the-new-engineering-team-structures/)
+- **Mike Gozzo og Jean-Philippe Leblanc.** Originalopslaget og artiklen anbefaler praktisk erfaring med AI-værktøjer for at holde lederens tekniske dømmekraft ved lige. Gozzo beskriver skiftet mellem coaching og direkte involvering. Brug fx en prototype eller et review til at opdage friktion og lad teamet eje leverancen. Praktikerperspektiv til leder-POV’et. [Gozzo](https://www.linkedin.com/posts/mgozzo_at-zendesk-i-saw-the-sideline-model-work-ugcPost-7446950582352904192-qS3z/) · [Originalopslag](https://www.linkedin.com/feed/update/urn:li:activity:7446920291919753217/) · [Artikel](https://www.linkedin.com/pulse/sideline-coach-dead-jean-philippe-leblanc-fg1be/)
+
 ### Geoff Charles om Ramp: Find den næste flaskehals
 
 - **Kilder:** [Konferenceoplæg](https://www.youtube.com/watch?v=ZG8Mf3P9xzI) og [Ramps egen beskrivelse af Inspect](https://ramp.com/blog/introducing-inspect). Fuld transskription ikke hentet. Noten bygger på videobeskrivelsen, offentligt indekserede transskriptuddrag og Ramps produktbeskrivelse.

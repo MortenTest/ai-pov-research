@@ -84,6 +84,8 @@ Stanford-modellen føjer et vigtigt filter til udvælgelsen: En opgave bør ikke
 
 ## Hvad skal AI gøre, og hvad skal mennesker gøre?
 
+**Kontrolleret autonomi.** Lad agenten løse et afgrænset trin. Lad arbejdsgangen eje tilstand, tidsplan, rettigheder og overlevering til mennesker. Brug kode til kontroller med et entydigt facit og fagligt review, hvor kvalitet kræver skøn. [Sam Mindlin](https://www.linkedin.com/posts/sammindlin_controlledautonomy-aiagents-enterpriseai-share-7533609912925564929-x-xa/)
+
 ### Aktuelt take
 
 Skel mellem faste regler, modelbaseret vurdering og menneskelig dømmekraft. En moden løsning bruger ikke nødvendigvis AI til mest muligt. Den bruger almindelig kode til stabile regler, AI til relevante tvetydige vurderinger og mennesker dér, hvor ansvar, relationer, læring eller fejlkostnad kræver det.
@@ -117,6 +119,8 @@ Gentagne handlinger kan derefter risikogradueres efter reversibilitet, blast rad
 - eller nye tekniske muligheder flytter grænsen for, hvad der kan udføres stabilt.
 
 ## Hvordan ændrer AI teams og produktudvikling?
+
+**Én ansvarlig for resultatet.** Schmidts DRI-model og Lerners anonyme case åbner for bredere leveranceejerskab. Afprøv, om en navngiven ansvarlig kan reducere beslutningsventetid, samtidig med at teamet bevarer faglig sparring, sammenhæng på tværs og dækning ved fravær. Case og model giver hypoteser om rollefordeling. [Schmidts artikel](https://www.amazingcto.com/musings-on-the-new-engineering-team-structures/) · [Lerners opslag](https://www.linkedin.com/posts/mrlerner_one-of-my-former-coaching-clients-is-now-share-7534683572146905088-aMDP/)
 
 **Ramp som praktikercase.** Geoff Charles beskriver AI-støtte gennem produktforløbet fra kundesignal til lancering. Ramp beskriver desuden, hvordan kolleger kan tilføre kontekst, tydeliggøre begrænsninger og justere retningen i en delt Inspect-session før review. Det giver et konkret mønster til at teste, om fælles kontekst tidligere i arbejdet reducerer afklaringer og omarbejde senere. [Oplæg](https://www.youtube.com/watch?v=ZG8Mf3P9xzI) · [Læsbar primærkilde](https://ramp.com/blog/introducing-inspect)
 
@@ -188,6 +192,8 @@ En yderligere arbejdshypotese er, at outcome-teamet skal **eje den agentfabrik, 
 - eller et produktprojekt kan bruges til at teste, om denne arbejdsform giver bedre beslutninger og bredere deltagelse.
 
 ## Hvad er lederens opgave?
+
+**Lederens kontakt med arbejdet.** Leblanc og Gozzo foreslår, at ledere selv prøver værktøjer og arbejdsgange for bedre at kunne vurdere kvalitet, risiko og flaskehalse. Et konkret greb er at gennemgå en rigtig leverance med teamet fra prototype til review og bruge det, lederen ser, til at forbedre rammerne. Teamet beholder mandatet til at levere. [Leblancs artikel](https://www.linkedin.com/pulse/sideline-coach-dead-jean-philippe-leblanc-fg1be/)
 
 ### Aktuelt take
 
