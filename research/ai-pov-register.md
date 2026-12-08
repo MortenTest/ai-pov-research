@@ -219,6 +219,7 @@ Det skarpe arbejdsspørgsmål er fortsat:
 - Block udfordrer permanent mellemledelse som informationsrouter og foreslår i stedet specialister, midlertidige outcome-ejere og player-coaches omkring en fælles virksomhedsmodel. Det er et konkret og vigtigt modforslag, men stadig Block og Sequoias egen tese om en overgang, som er i tidlig fase.
 - Jay Sung foreslår et enkelt accountability-signal: AI-initiativer bør have en navngiven forretningsejer med ansvar for resultatet efter 12 måneder, ikke kun en IT- eller innovationssponsor med ansvar for go-live. Det er en praktikerheuristik, ikke dokumentation for kausal effekt.
 - Søndergaard Poulsen beskriver “company as executable governance”: strategi, adfærd, beslutningsrettigheder, politikker og organisatorisk hukommelse gøres maskinlæsbare, så agenter kan handle inden for dem. Pointen konkretiserer ledelsens arkitekturansvar, men organisationens tavse viden, konflikter og situationsafhængige skøn kan ikke antages fuldt specificerbare.
+- Mollicks fortolkning af [Anthropics interviewstudie](https://www.anthropic.com/research/working-with-ai) giver en hypotese om adoption: Aftal med medarbejderne, hvad de selv får ud af at ændre arbejdet, og hvad frigjort kapacitet skal bruges til. Undersøg, om den aftalte gevinst faktisk viser sig. Opslaget tilfører ikke ny uafhængig evidens.
 
 ### Modsignaler og usikkerheder
 
@@ -266,6 +267,7 @@ Det afgørende forbindelsesled er en **promoveringsvej**: Agentgenererede observ
 - Søndergaard Poulsen udvider den maskinlæsbare kontekst til strategi, kultur, forventet adfærd, beslutningsmandat, governance og organisatorisk hukommelse. Det konkretiserer, hvad autonome agenter behøver, men kilden overvurderer sandsynligvis, hvor fuldstændigt en dynamisk organisation kan kravspecificeres.
 - Krivitskys platformkritik sætter en organisatorisk grænse for fælleslaget: Platformen bør levere håndhævede rammer og høste dokumenteret genbrug, ikke overtage outcome-teamets konkrete agentdesign og læring.
 - Second Foundations kommando-/datagrænse konkretiserer én kontrol, som fælleslaget kan håndhæve på tværs af lokale agenter: autoritative instruktionskanaler, verificerede identiteter og risikobaseret eskalation. Den lokale agent kan stadig eje sit workflow, mens platformen ejer, hvem der må give den ordrer og hvilke handlinger den må udføre.
+- [Anthropics FDE-playbook](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) gør produktionsparathed konkret: Aftal faglige acceptkriterier før byg, sammenlign på rigtige sager uden at overtage arbejdet, og brug evidensen ved go/no-go. Navngiv en driftsejer, og genbrug forløbets evals og beslutningspunkter, hvor de passer. Det er en leverandørbeskrevet metode.
 
 ### Modsignaler og usikkerheder
 
@@ -313,6 +315,7 @@ Målingen skal også føre til handling. Før et initiativ starter, bør organis
 - Jay Sung foreslår tre tidlige faresignaler: ingen forretningsejer med P&L-ansvar, go-live som succeskriterium og et problem uden kvantificeret baseline. Den konkrete anbefaling om en 90-dages review og en navngiven 12-måneders outcome-ejer er anvendelig, men bygger på praktikererfaring.
 - Jimmy Bijlani foreslår en økonomisk diligence-pakke for AI-software: GRR, seats og ARR-bro pr. kohorte; faktisk inkrementel AI-omsætning og betalt adoption; samt cost per task inklusive tokens, retries, orkestrering, menneskeligt review og support. Det skærper totaløkonomien, men er en investor-/praktikertese.
 - No AI Slop-manifestet skærper review-asymmetrien: produktionsomkostningen kan nærme sig nul, mens modtagerens tid til at forstå og kontrollere output ikke gør. Derfor er leveret og anvendt resultat vigtigere end linjer kode, dokumentlængde, tokens eller antal parallelle agenter.
+- [Ramp AI Index](https://ramp.com/data/ai-index) viser stor spredning blandt AI-betalende virksomheder i oktober 2026: 10.199,20 USD pr. medarbejder pr. måned som median i den øverste 1 % mod 16,32 USD for medianvirksomheden blandt de betalende. Det er observeret forbrug, ikke effekt. Til styring er omkostning pr. accepteret leverance mere informativ, især når review og omarbejde tælles med.
 
 ### Modsignaler og usikkerheder
 
