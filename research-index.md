@@ -4,6 +4,11 @@ Et kort, genfindeligt indeks over ressourcer, der er blevet behandlet og har giv
 
 ## Processed insights
 
+### Andrew Hall og Anthropic — styring af flere agenter
+
+- **Destination:** Hvad skal organisationen bygge? Anthropics interne observationer og afgrænsede simulationer viser, at agenter kan træffe rimelige valg hver for sig og alligevel udføre samme opgave flere gange, lade den falde mellem to stole eller opbruge en fælles kvote. I en simulation faldt dubletter med eksplicit opgaveejerskab, men en fraværende ejer kunne efterlade opgaven uløst. En reservation med udløb gav mulighed for overtagelse. [Halls opslag](https://www.linkedin.com/posts/andrew-hall-40a88444_new-research-in-our-internal-multi-agent-share-7536536094893568000-VdfM/) · [Anthropics studie](https://www.anthropic.com/research/multi-agent-governance)
+- **Anvendelse:** Test på tværs af agenter, om en opgave bliver udført én gang, også ved samtidighed og fravær. Lad platformen håndhæve ejerskab og kvoter. Giv fælles instruktioner en autoritativ kilde, et afgrænset anvendelsesområde og en vej til at blive erstattet eller fjernet. Studiet viser regelophobning og eksempler på forældede regler, men ikke at færre regler i sig selv giver bedre drift.
+
 ### Produktbyggere, beslutningsmandat og reviewkø
 
 - **Adam Faik, The AI Thinker.** Under **Hvordan ændrer AI teams og produktudvikling?** Faire giver en produktorienteret udvikler mandat til afgrænsede problemer, men lader PM drive opgaver med høj tværgående koordinering eller risiko. Faire træner og vurderer produktdømmekraft. I Faiks gengivelse af Atlassians forsøg med fælles builder-roller vendte deltagerne tilbage til deres gamle roller, da retning og beslutninger blev en flaskehals. Det er tidlige, ikke-sammenlignelige caseberetninger. Afprøv derfor ejerskab efter opgavens koordineringsbehov, ikke en ny fælles titel. [Faik](https://www.theaithinker.com/p/how-to-reorganize-product-teams-around) · [Faires egen case](https://craft.faire.com/accelerating-product-development-in-the-ai-age-how-faire-developed-product-builders-fe70044854b5)

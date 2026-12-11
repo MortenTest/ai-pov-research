@@ -269,6 +269,7 @@ Det afgørende forbindelsesled er en **promoveringsvej**: Agentgenererede observ
 - Krivitskys platformkritik sætter en organisatorisk grænse for fælleslaget: Platformen bør levere håndhævede rammer og høste dokumenteret genbrug, ikke overtage outcome-teamets konkrete agentdesign og læring.
 - Second Foundations kommando-/datagrænse konkretiserer én kontrol, som fælleslaget kan håndhæve på tværs af lokale agenter: autoritative instruktionskanaler, verificerede identiteter og risikobaseret eskalation. Den lokale agent kan stadig eje sit workflow, mens platformen ejer, hvem der må give den ordrer og hvilke handlinger den må udføre.
 - [Anthropics FDE-playbook](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) gør produktionsparathed konkret: Aftal faglige acceptkriterier før byg, sammenlign på rigtige sager uden at overtage arbejdet, og brug evidensen ved go/no-go. Navngiv en driftsejer, og genbrug forløbets evals og beslutningspunkter, hvor de passer. Det er en leverandørbeskrevet metode.
+- [Anthropics multi-agent-studie](https://www.anthropic.com/research/multi-agent-governance) supplerer test af den enkelte agent med test af fælles adfærd: Kan systemet håndtere samtidige krav på samme opgave, en ejer der går offline, en delt kvote og en regel der er trukket tilbage? Brug håndhævet opgaveejerskab med fallback og én autoritativ kilde til gældende regler. De konkrete greb bygger på interne observationer og afgrænsede simulationer, ikke generelle effektmål.
 
 ### Modsignaler og usikkerheder
 
