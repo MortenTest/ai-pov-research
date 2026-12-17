@@ -4,6 +4,12 @@ Et kort, genfindeligt indeks over ressourcer, der er blevet behandlet og har giv
 
 ## Processed insights
 
+### Produktkrav og evals i AI-understøttede teams
+
+- **Nicolai von Bismarck og Joseph Faucher.** Under **Hvordan ændrer AI teams og produktudvikling?** Teamet prøvede mockups uden kravdokument og derefter ét stort kravdokument for hele produktet. Deres nuværende praksis er mockups efterfulgt af én kort, versionsstyret PRD pr. arbejdsgang. Agenter udarbejder udkast og bygger. En navngiven person former mockuppen, gennemgår kravene og ejer den gældende specifikation. Kommentarerne fremhæver konflikter på tværs af arbejdsgange og forældede filer. Von Bismarck beskriver automatisk varsling til ejeren og en foreløbig uformel opfølgning. [Opslag](https://www.linkedin.com/posts/nicolai-von-bismarck_how-we-use-ai-to-build-products-has-changed-share-7537200716122320897-Ctcf/)
+- **Tyler Phillips — Apollo.io.** Under samme POV beskriver Phillips én PM til 21 udviklere organiseret i pods på 3–5 med eget problemområde, OKR og en ansvarlig udvikler. Han bruger AI til syntese, PRD-udkast og prototype-review og bruger mere af sin tid på evals. Han ejer fortsat produktretning og taler med kunder. Forholdstallet og de rapporterede forretningsresultater er selvrapporterede fra én organisation. Kommentarerne rejser spørgsmålet om uafhængig vurdering, når samme person bygger løsningen og skriver testen. [Opslag](https://www.linkedin.com/posts/jtylerphillips_ad-share-7538983419498737665--j8r/)
+- **Forskningskontekst.** Agarwal m.fl. fandt én registreret forfatter i 98,3 % af filer med historik og botforfatterskab i 68,5 % af inline-kommentarer på specs i deres stikprøve af offentlige repositories. Målingen omfatter GitHub-spor. Det er uvist, hvor meget review der foregår mundtligt eller andre steder. [Arbejdspapir](https://arxiv.org/abs/2608.25202)
+
 ### Teammandat, Norlys og skalering af agentarbejde
 
 - **Søren Raaschou — Agile in the Age of AI.** Under **Hvordan ændrer AI teams og produktudvikling?** Raaschou beskriver mindre teams med bredere kompetencer, fælles skills og MCP-integrationer samt en dataplatform. Han argumenterer for at flytte beslutningsmandatet tættere på brugerfeedbacken, så hurtigere udvikling kan give kortere læringscyklusser. Praktikererfaring uden sammenlignelige effektmål. [Artikel](https://medium.com/@raaschou/agile-in-the-age-of-ai-95270a3de3e9)
